@@ -1,0 +1,62 @@
+.
+├── dataset
+│   ├── chunks_base.csv
+│   ├── chunks_with_embeddings.csv
+│   ├── domande.csv
+│   ├── ground_truth
+│   │   ├── dish_mapping.json
+│   │   └── ground_truth_mapped.csv
+│   ├── knowledge_base
+│   │   ├── blogpost
+│   │   │   ├── blog_etere_del_gusto.html
+│   │   │   └── blog_sapore_del_dune.html
+│   │   ├── codice_galattico
+│   │   │   ├── Codice Galattico.docx
+│   │   │   └── Codice Galattico.pdf
+│   │   ├── menu
+│   │   │   ├── Anima Cosmica.pdf
+│   │   │   ├── Armonia Universale.pdf
+│   │   │   ├── Cosmica Essenza.pdf
+│   │   │   ├── Datapizza.pdf
+│   │   │   ├── Eco di Pandora.pdf
+│   │   │   ├── Eredita Galattica.pdf
+│   │   │   ├── Essenza dell Infinito.pdf
+│   │   │   ├── Il Firmamento.pdf
+│   │   │   ├── L Architetto dell Universo.pdf
+│   │   │   ├── L Eco dei Sapori.pdf
+│   │   │   ├── L Equilibrio Quantico.pdf
+│   │   │   ├── L Essenza Cosmica.pdf
+│   │   │   ├── L Essenza del Multiverso su Pandora.pdf
+│   │   │   ├── L Essenza delle Dune.pdf
+│   │   │   ├── L Essenza di Asgard.pdf
+│   │   │   ├── L Etere del Gusto.pdf
+│   │   │   ├── L infinito in un Boccone.pdf
+│   │   │   ├── L Oasi delle Dune Stellari.pdf
+│   │   │   ├── L Universo in Cucina.pdf
+│   │   │   ├── Le Dimensioni del Gusto.pdf
+│   │   │   ├── Le Stelle che Ballano.pdf
+│   │   │   ├── Le Stelle Danzanti.pdf
+│   │   │   ├── Ristorante delle Dune Stellari.pdf
+│   │   │   ├── Ristorante Quantico.pdf
+│   │   │   ├── Sala del Valhalla.pdf
+│   │   │   ├── Sapore del Dune.pdf
+│   │   │   ├── Stelle Astrofisiche.pdf
+│   │   │   ├── Stelle dell Infinito Celestiale.pdf
+│   │   │   ├── Tutti a TARSvola.pdf
+│   │   │   └── Universo Gastronomico di Namecc.pdf
+│   │   └── misc
+│   │       ├── Distanze.csv
+│   │       ├── Manuale di Cucina.pdf
+│   │       └── pizzaverse.png
+│   └── structured_menu_db.json
+├── db
+│   └── schema.sql
+├── docker-compose.yml
+├── project_tree.txt
+├── pyproject.toml
+├── README.md
+├── requirements.txt
+├── src
+└── uv.lock
+
+10 directories, 50 files
