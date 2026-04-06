@@ -1,0 +1,2 @@
+### Crea il project_tree ###
+tree > project_tree.txt
